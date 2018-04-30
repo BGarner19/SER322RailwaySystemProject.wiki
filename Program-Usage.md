@@ -1,4 +1,4 @@
-#How to Use the Program
+# How to Use the Program
 1. You can run any query against the database by using the field at the bottom of the program and pressing query database. Note that ANY query can be run from this box, so please be conscious of actions that may affect the integrity of the database, such as deletion of tables or schemas.
 2. To find tickets matching certain conditions, use the Find Tickets... text boxes. Use the name of the stations and the time in 24 hour format. You may choose to fill out all 3 text boxes, none of the text boxes, or a mixture to find matching tickets.This will result in matching ticketID's being returned.
 3. To find passengers matching certain conditions, use the Find Passengers... text boxes. Use the TYPE of the ticket (Adult, Child, Senior, etc.) and the ID of the trip. You may fill out either text box, both, or neither. This will result in a list of matching passenger names.
