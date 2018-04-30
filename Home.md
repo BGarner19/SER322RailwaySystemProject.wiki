@@ -5,7 +5,9 @@ The goal of the project was to create a system that uses a database to model a R
 ## Tools Used
 
 PostgreSQL 10.3
+
 pgAdmin 4
+
 Java 9
 
 ## Team Members
