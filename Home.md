@@ -9,6 +9,7 @@ PostgreSQL 10.3
 pgAdmin 4
 
 Java 9
+
 IntelliJ
 
 ## Team Members
